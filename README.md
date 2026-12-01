@@ -10,3 +10,8 @@ Learning Git and GitHub Fundamentals.
 - Branching
 - Pull Requests
 - Merging
+
+## Practical Work
+- Created a feature branch
+- Practiced Git branching
+- Practiced GitHub workflow
